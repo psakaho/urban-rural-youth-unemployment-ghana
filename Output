@@ -1,0 +1,86 @@
+# Results Summary
+
+## 1. Univariate findings (Chapter Four)
+
+The thesis reports an overall study sample of **1,179,422 youths aged 15–35**.
+
+### Geographic distribution
+Greater Accra accounted for 18.8% of the sample (221,903), followed by Ashanti at 18.0% (212,531). North East had the smallest reported share at 2.0% (23,675).
+
+### Locality
+The thesis reports that 60.5% (712,970) of youths lived in urban areas and 39.6% (466,452) in rural areas.
+
+### Educational attainment
+Basic education was the largest category (37.3%; 439,544), followed by secondary education (31.1%; 368,086). Tertiary education accounted for 13.5% (158,759), no education 15.9% (187,719), and post-secondary education 2.2% (25,314).
+
+### Literacy
+Among the 583,595 observations reported in the literacy table, 75.0% (435,871) were literate and 25.0% (147,724) were non-literate.
+
+### ICT ownership
+The table reports 533,384 youths (92.0%) as owning an internet-accessible ICT device and 46,373 (8.0%) as not owning one.
+
+### Housing and tenancy
+Among 577,865 observations in the housing/tenancy table, 48.5% (280,430) were owner-occupiers, 36.3% (209,501) rented, 13.1% (75,614) lived rent-free, 1.5% (8,817) were caretakers, 0.4% (2,233) were perching and 0.2% (1,074) were squatting. The table also reports 196 observations in an “Other” category.
+
+### Age and sex
+The largest age group was 15–19 (28.0%; 330,207). The 20–24 group accounted for 25.1% (295,533), 25–29 for 22.2% (262,232), and 30–35 for 24.7% (291,450). The sex distribution was 49.2% male (579,801) and 50.8% female (599,621).
+
+## 2. Bivariate findings (Chapter Five)
+
+The thesis used Pearson chi-square tests with a 5% significance threshold.
+
+### Region
+The reported unemployment percentage was highest in Savannah (29.2%), followed by Upper East (26.3%) and North East (24.8%). Oti had the lowest reported percentage (9.3%). The association between region and employment status was statistically significant (Pearson χ²(15) = 3.0e+03; p < 0.01; Cramér's V = 0.0715).
+
+### Locality
+The table reports unemployment of 20.4% in urban areas and 18.6% in rural areas. The association was statistically significant (Pearson χ²(1) = 264.2043; p = 0.00; Cramér's V = 0.0213).
+
+### Demographic and socioeconomic characteristics
+The bivariate tables report statistically significant associations between unemployment and educational attainment, literacy, ICT ownership, housing/tenancy, age group and sex (reported p-values < 0.01).
+
+Selected patterns reported in the thesis:
+- Unemployment was highest among those with secondary education (24.9%) and lowest among those with post-secondary education (11.2%) in the bivariate table.
+- Unemployment was 19.9% among literate youths and 19.1% among non-literate youths.
+- Unemployment was 26.3% among those not owning an internet-accessible ICT device and 19.1% among owners.
+- The highest reported unemployment by age was among 15–19-year-olds (40.8%); the lowest was among 30–35-year-olds (11.0%).
+- The table reports 22.3% unemployment among females and 17.4% among males.
+
+The bivariate table for housing/tenancy reports 22.2% unemployment among owner-occupiers, 19.9% among squatters, 19.1% among rent-free residents, 18.0% among those perching, and 16.8% among renters, caretakers and “Other”.
+
+## 3. Multivariate findings (Chapter Six)
+
+The thesis presents a national binary logistic regression model and separate urban and rural models. The reference categories reported in the tables include urban locality, tertiary education, literate, owning an ICT device, owner-occupied housing, male and Savannah Region.
+
+### National model
+The narrative reports that rural youths had 1.3 times the odds of unemployment compared with urban youths. Relative to tertiary education, post-secondary education was associated with higher odds (OR 1.3), while secondary (OR 0.5), basic (OR 0.7) and no education (OR 0.7) were associated with lower odds. Non-literate youths had higher odds than literate youths (OR 1.22). Not owning an internet-accessible ICT device was associated with lower odds (OR 0.5). Compared with owner-occupiers, the reported odds were higher for renters (OR 1.5), rent-free residents (OR 1.2), those perching (OR 1.2), squatters (OR 1.2) and caretakers (OR 1.4). Females had lower odds than males (OR 0.7).
+
+The national regression table reports rural locality OR 1.3 (95% CI 1.31–1.35; p < 0.01); post-secondary OR 1.3 (1.20–1.33; p < 0.01); non-literate OR 1.22 (1.19–1.26; p < 0.01); not owning ICT OR 0.5 (0.53–0.55; p < 0.01); renting OR 1.5 (1.47–1.52; p < 0.01); and female OR 0.7 (0.72–0.74; p < 0.01). Refer to the CSV for the other reported coefficients.
+
+### Urban model
+The urban model reports higher odds for post-secondary education relative to tertiary education (OR 1.2), and lower odds for secondary (OR 0.5), basic (OR 0.7) and no education (OR 0.6). Non-literate youths had higher odds than literate youths (OR 1.2). Not owning an ICT device was associated with lower odds (OR 0.4). Compared with owner-occupiers, the reported odds were higher for renting (OR 1.6), rent-free (OR 1.3), perching (OR 1.3), squatting (OR 1.4) and caretakers (OR 1.5). Females had lower odds than males (OR 0.8).
+
+### Rural model
+The rural model reports higher odds for post-secondary education relative to tertiary education (OR 1.2), and lower odds for secondary (OR 0.3), basic (OR 0.5) and no education (OR 0.6). Non-literate youths had higher odds (OR 1.3). Not owning an ICT device was associated with lower odds (OR 0.6). Compared with owner-occupiers, the reported odds were higher for renting (OR 1.1), rent-free (OR 1.1), perching (OR 1.2) and caretakers (OR 1.3); squatting was reported at OR 0.8 and its confidence interval included 1. Females had lower odds than males (OR 0.6).
+
+## 4. Recommendations reported in the thesis
+
+The thesis recommends:
+- Strengthening partnerships between educational institutions and industry to align curricula with labour-market needs.
+- Expanding practical learning, internships, apprenticeships and cooperative programmes.
+- Providing digital literacy training and improving access to digital learning and job-search resources, particularly in rural areas.
+- Implementing programmes to address gender disparities, including mentorship, career development, fair hiring, family-friendly workplace policies and equal pay.
+- Developing housing policies and support for young people in renting, rent-free, perching or caretaker arrangements.
+
+## 5. Interpretation cautions and issues to verify
+
+The following issues should be checked against the original Stata scripts and output before publication:
+
+1. **Sample-selection inconsistency:** the methodology chapter says the source file contained 606,163 persons and then says filtering produced 1,179,422 youths. This is internally inconsistent.
+2. **Different denominators:** the overall sample is 1,179,422, while literacy, housing, and bivariate tables use smaller valid totals. The scripts should clarify missing-data exclusions and the denominator for each analysis.
+3. **Literacy totals:** the descriptive literacy table reports 583,595 observations, while the bivariate literacy table reports 579,776.
+4. **Employment outcome totals:** several bivariate tables use 579,776 observations, substantially fewer than the overall sample.
+5. **Regression reporting:** some prose descriptions use phrases such as “0.2 times more likely” where the table reports an odds ratio of 1.2. The table values are reproduced as printed; interpretation should use the odds-ratio scale carefully.
+6. **Urban/rural housing results:** the rural squatting estimate is OR 0.8 with a 95% confidence interval of 0.57–1.20, which includes 1. The thesis narrative should not describe this estimate as statistically significant without checking the model output.
+7. **Table transcription:** some standard errors, z-statistics and confidence intervals in Table 6.2 appear misaligned or inconsistent in the extracted thesis table. Verify against Stata output before treating those fields as final.
+
+This document is a thesis-based transcription and summary. It does not constitute a fresh reanalysis of the census microdata.
