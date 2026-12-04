@@ -1,0 +1,11 @@
+# STATA datasets and output files
+*.dta
+*.log
+*.smcl
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
