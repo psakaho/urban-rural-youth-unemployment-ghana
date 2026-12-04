@@ -1,0 +1,111 @@
+# Research Methodology
+
+## Study title
+**Correlates of Urban and Rural Youth Unemployment in Ghana**
+
+## Study purpose and objectives
+The study examined factors associated with youth unemployment in Ghana, with particular attention to differences between urban and rural settings. Its specific objectives were to:
+1. Assess the correlates of urban and rural unemployment.
+2. Examine the relationship between educational attainment and unemployment.
+3. Examine the relationship between literacy and unemployment.
+4. Investigate the relationship between ownership of an internet-accessible ICT device and unemployment.
+5. Examine the relationship between housing and tenancy arrangements and unemployment.
+
+The research questions addressed differences in the correlates of youth unemployment between urban and rural areas, the relationship between demographic characteristics and unemployment, and the relationship between unemployment, technology use and housing arrangements.
+
+## Data source
+The study used secondary data from Ghana's **2021 Population and Housing Census (PHC)**. The thesis describes the PHC as a comprehensive source of demographic, housing and socioeconomic information.
+
+The analysis focused on young people aged **15–35 years**. The thesis reports an analytical sample of **1,179,422 youths**.
+
+The thesis also states that the de facto population data file represented 10% of the 2021 PHC data. However, the methodology chapter gives an original file count of 606,163 and then states that filtering produced 1,179,422 youth records. These two figures are internally inconsistent as written in the thesis and should be checked against the original data-processing script or source file before making a reproducibility claim.
+
+## Study population and sample selection
+The study population comprised persons aged 15–35 years in Ghana. The analysis selected this age group from the census data because it was the population of interest for the study. The thesis notes that census questions on demographics and economic activity were asked of persons in the working-age population (15–64 years).
+
+The reported analytical sample is 1,179,422 youths. Some descriptive and bivariate tables report smaller valid totals for particular variables or analyses. These table-specific denominators are retained in the output files and should not be treated as interchangeable with the overall reported sample.
+
+## Variables
+
+### Outcome variable
+**Employment status / youth unemployment:** the thesis operationalised economic activity status using two categories:
+- Employed
+- Unemployed
+
+The outcome was treated as binary for the logistic regression analysis.
+
+### Explanatory variables
+The study examined:
+- Geographical locality: urban or rural
+- Educational attainment: no education, basic, secondary, post-secondary and tertiary
+- Literacy: literate or non-literate in English (ability to read and write in English)
+- Ownership of an internet-accessible ICT device: yes or no
+- Housing and tenancy arrangement: owner-occupied, renting, rent-free, squatting, caretaker and perching; some tables also report an “Other” category
+- Age group: 15–19, 20–24, 25–29 and 30–35
+- Sex: male or female
+- Region: Ghana's 16 administrative regions
+
+The thesis describes age and sex as demographic characteristics and region as a measure for examining regional differences in youth unemployment.
+
+## Analytical approach
+
+All analyses were conducted using **Stata**. The study used three levels of analysis.
+
+### 1. Univariate analysis
+Frequencies and percentages were generated to describe the distribution of the study population across the selected demographic, educational, literacy, ICT ownership, locality, regional and housing/tenancy characteristics.
+
+### 2. Bivariate analysis
+The study examined the association between youth unemployment and the explanatory variables. The **Pearson chi-square test** was used to assess statistical association, with the significance level set at **5% (α = 0.05)**. The thesis also reports Cramér's V for selected cross-tabulations.
+
+### 3. Multivariate analysis
+Because employment status was treated as a binary outcome, the study used **binary logistic regression**. The thesis reports:
+- A national model examining correlates of youth unemployment in Ghana.
+- A separate model for urban youth.
+- A separate model for rural youth.
+
+Odds ratios, standard errors, z-statistics, p-values and 95% confidence intervals are reported in the regression tables. Statistical significance was assessed at the 5% level.
+
+## Data limitations recorded in the thesis
+The thesis identifies the following limitations:
+- Census data are collected using standardised instruments designed for broad population coverage and may not capture the full complexity of youth unemployment.
+- The available data do not sufficiently capture unemployment duration, occupational skills, job-search methods or social capital.
+- Self-reported information may be affected by reporting bias or inaccuracies.
+- The study assumes homogeneity within urban and rural categories and does not account for intra-regional variation.
+- The binary employment-status classification does not capture the complexity of employment situations, including part-time and informal work.
+- Qualitative interviews or focus group discussions could have provided additional insight into young people's experiences.
+
+## Reproduction notes
+The Stata scripts should document the data preparation, recoding, descriptive analysis, chi-square tests and logistic regression models. Reproducing the analysis requires access to the underlying census data and the appropriate data-use permissions. The census microdata are not included in this repository.
+
+Before describing the project as fully reproducible, verify the sample-selection steps, the source-file count, variable coding, missing-data handling, reference categories and model specifications against the original `.do` files. The thesis contains some denominator and reporting inconsistencies that are explicitly flagged in `outputs/results_summary.md`.
+
+
+# Variable Definitions
+
+This document summarises the variables as described in Chapter Three of the thesis. Confirm the exact Stata variable names and numeric codes against the original `.do` files and data dictionary before using these definitions in code.
+
+| Concept / variable | Description in the thesis | Categories / measurement |
+|---|---|---|
+| Employment status | Economic activity status; dependent variable | Employed; unemployed |
+| Geographical locality | Type of locality | Urban; rural |
+| Educational attainment | Highest level of schooling attended/completed | No education; basic; secondary; post-secondary; tertiary |
+| Literacy | Ability to read and write in English | Literate; non-literate |
+| Internet-accessible ICT device ownership | Ownership of a functional internet-connectable device (e.g. smartphone, tablet or laptop) | Yes; no |
+| Housing and tenancy arrangement | Present holding/tenancy arrangement of dwelling | Owner-occupied; renting; rent-free; squatting; caretaker; perching; “Other” appears in some output tables |
+| Age group | Age in completed years, grouped into five-year bands | 15–19; 20–24; 25–29; 30–35 |
+| Sex | Respondent's sex | Male; female |
+| Region | Region of residence | 16 administrative regions of Ghana |
+
+## Important coding and interpretation notes
+
+1. The thesis defines literacy for this analysis in terms of the ability to read and write in English, although it notes that the census captures literacy in other languages too.
+2. The thesis describes ICT ownership as ownership of a functional device that can connect to the internet.
+3. The thesis uses owner-occupied as the reference category for housing/tenancy in the national and locality-specific regression tables.
+4. Tertiary education is the reference category for educational attainment in the regression tables.
+5. Literate is the reference category for literacy; owning an ICT device is the reference category for ICT ownership; male is the reference category for sex.
+6. Urban is the reference category for locality in the national regression model. Savannah is the reference region in the national regression table.
+7. “Other” appears in some housing/tenancy output tables, although it is not listed among the principal categories in the variable measurement table.
+8. Confirm all underlying numeric codes, missing-value conventions and exact Stata variable names from the source scripts. They are not supplied in the thesis text reproduced here.
+
+
+
