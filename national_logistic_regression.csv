@@ -1,0 +1,37 @@
+﻿Variable,Category,Odds_ratio,Std_error,z,p_value,CI_lower,CI_upper,Reference_category
+Locality,Urban,1,,,,,,Urban
+Locality,Rural,1.3,0.0,34.5,<0.01,1.31,1.35,Urban
+Education,Tertiary,1,,,,,,Tertiary
+Education,Post-secondary,1.3,0.0,8.6,<0.01,1.2,1.33,Tertiary
+Education,Secondary,0.5,0.0,-62.3,<0.01,0.46,0.48,Tertiary
+Education,Basic,0.7,0.0,-31.6,<0.01,0.66,0.7,Tertiary
+Education,No education,0.7,0.0,-18.2,<0.01,0.67,0.72,Tertiary
+Literacy,Literate,1,,,,,,Literate
+Literacy,Non-literate,1.22,0.0,13.4,<0.01,1.19,1.26,Literate
+ICT ownership,Owning,1,,,,,,Owning
+ICT ownership,Not owning,0.5,0.0,-44.1,<0.01,0.53,0.55,Owning
+Housing/tenancy,Owner-occupied,1,,,,,,Owner-occupied
+Housing/tenancy,Renting,1.5,0.0,48.9,<0.01,1.47,1.52,Owner-occupied
+Housing/tenancy,Rent-free,1.2,0.0,19.6,<0.01,1.21,1.26,Owner-occupied
+Housing/tenancy,Perching,1.2,0.1,3.8,<0.01,1.11,1.38,Owner-occupied
+Housing/tenancy,Squatting,1.2,0.1,2.0,0.049,1.0,1.36,Owner-occupied
+Housing/tenancy,Caretaker,1.4,0.0,11.6,<0.01,1.33,1.49,Owner-occupied
+Housing/tenancy,Other,1.4,0.3,1.7,0.082,0.96,2.01,Owner-occupied
+Sex,Male,1,,,,,,Male
+Sex,Female,0.7,0.0,-46.2,<0.01,0.72,0.74,Male
+Region,Savannah,1,,,,,,Savannah
+Region,Western,1.3,0.0,10.7,<0.01,1.25,1.38,Savannah
+Region,Central,1.5,0.0,15.2,<0.01,1.39,1.53,Savannah
+Region,Greater Accra,1.8,0.0,23.8,<0.01,1.69,1.85,Savannah
+Region,Volta,1.5,0.0,13.8,<0.01,1.38,1.53,Savannah
+Region,Eastern,1.6,0.0,18.2,<0.01,1.5,1.65,Savannah
+Region,Ashanti,1.6,0.0,19.2,<0.01,1.51,1.65,Savannah
+Region,Western North,1.3,0.0,9.3,<0.01,1.24,1.38,Savannah
+Region,Ahafo,1.7,0.0,14.9,<0.01,1.55,1.77,Savannah
+Region,Bono,1.3,0.0,10.4,<0.01,1.26,1.4,Savannah
+Region,Bono East,2.0,0.1,25.3,<0.01,1.92,2.14,Savannah
+Region,Oti,3.9,0.1,37.2,<0.01,3.6,4.15,Savannah
+Region,Northern,1.9,0.1,26.2,<0.01,1.84,2.03,Savannah
+Region,North East,1.3,0.0,8.1,<0.01,1.22,1.38,Savannah
+Region,Upper East,1.2,0.0,3.9,<0.01,1.06,1.18,Savannah
+Region,Upper West,1.8,0.1,19.3,<0.01,1.72,1.95,Savannah

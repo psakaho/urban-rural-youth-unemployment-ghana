@@ -1,0 +1,37 @@
+﻿Model,Variable,Category,Odds_ratio,Std_error,z,p_value,CI_lower,CI_upper,Reference_category,Notes
+Urban,Education,Tertiary,1,,,,,,Tertiary,Reference
+Urban,Education,Post-secondary,1.2,0.0,6.4,<0.01,1.15,1.29,Tertiary,
+Urban,Education,Secondary,0.5,0.0,-51.3,<0.01,0.5,0.52,Tertiary,
+Urban,Education,Basic,0.7,0.0,-21.8,<0.01,0.72,0.76,Tertiary,
+Urban,Education,No education,0.6,0.0,-17.1,<0.01,0.6,0.67,Tertiary,
+Rural,Education,Tertiary,1,,,,,,Tertiary,Reference
+Rural,Education,Post-secondary,1.2,0.1,2.9,<0.01,1.05,1.32,Tertiary,
+Rural,Education,Secondary,0.3,0.0,-36.3,<0.01,0.31,0.35,Tertiary,
+Rural,Education,Basic,0.5,0.0,-23.8,<0.01,0.46,0.52,Tertiary,
+Rural,Education,No education,0.6,0.0,-14.8,<0.01,0.54,0.62,Tertiary,
+Urban,Literacy,Literate,1,,,,,,Literate,Reference
+Urban,Literacy,Non-literate,1.2,0.0,7.8,<0.01,1.13,1.23,Literate,
+Rural,Literacy,Literate,1,,,,,,Literate,Reference
+Rural,Literacy,Non-literate,1.3,0.0,13.0,<0.01,1.26,1.37,Literate,
+Urban,ICT ownership,Owning,1,,,,,,Owning,Reference
+Urban,ICT ownership,Not owning,0.4,0.0,-36.4,<0.01,0.41,0.45,Owning,
+Rural,ICT ownership,Owning,1,,,,,,Owning,Reference
+Rural,ICT ownership,Not owning,0.6,0.0,-32.5,<0.01,0.54,0.58,Owning,
+Urban,Housing/tenancy,Owner-occupied,1,,,,,,Owner-occupied,Reference
+Urban,Housing/tenancy,Renting,1.6,0.0,53.6,<0.01,1.61,1.67,Owner-occupied,
+Urban,Housing/tenancy,Rent-free,1.3,0.0,20.1,<0.01,1.28,1.35,Owner-occupied,
+Urban,Housing/tenancy,Perching,1.3,0.1,3.9,<0.01,1.16,1.57,Owner-occupied,
+Urban,Housing/tenancy,Squatting,1.4,0.1,3.8,<0.01,1.17,1.63,Owner-occupied,
+Urban,Housing/tenancy,Caretaker,1.5,0.1,10.8,<0.01,1.4,1.63,Owner-occupied,
+Urban,Housing/tenancy,Other,1.4,0.3,1.5,0.14,0.89,2.22,Owner-occupied,
+Rural,Housing/tenancy,Owner-occupied,1,,,,,,Owner-occupied,Reference
+Rural,Housing/tenancy,Renting,1.1,0.0,2.9,<0.01,1.1,1.17,Owner-occupied,
+Rural,Housing/tenancy,Rent-free,1.1,0.0,-36.3,<0.01,1.1,1.18,Owner-occupied,Reported z and CI require checking
+Rural,Housing/tenancy,Perching,1.2,0.1,-23.8,<0.01,1.04,1.43,Owner-occupied,Reported z and CI require checking
+Rural,Housing/tenancy,Squatting,0.8,0.2,-14.8,<0.01,0.57,1.2,Owner-occupied,95% CI includes 1; reported z requires checking
+Rural,Housing/tenancy,Caretaker,1.3,0.1,2.9,<0.01,1.19,1.41,Owner-occupied,
+Rural,Housing/tenancy,Other,1.4,0.4,-36.3,<0.01,0.75,2.62,Owner-occupied,Reported z and CI require checking
+Urban,Sex,Male,1,,,,,,Male,Reference
+Urban,Sex,Female,0.8,0.0,-27.1,<0.01,0.78,0.81,Male,
+Rural,Sex,Male,1,,,,,,Male,Reference
+Rural,Sex,Female,0.6,0.0,-40.6,<0.01,0.63,0.65,Male,
